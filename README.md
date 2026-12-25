@@ -2,7 +2,7 @@
 
 Comparing how language models behave as long-running narrative agents (AI game masters).
 
-**Status: draft, not yet published.**
+**Status: early draft.**
 
 ## Question
 
@@ -24,7 +24,7 @@ So far: 18 campaigns, 14 models from five families (Grok, DeepSeek, GLM, Kimi, A
 |---|---|
 | No run scores higher than Grok 4.2 on NPC agency, emergent stories or worldbuilding (one ties on worldbuilding). The Grok runs had a separate settings layer that most others did not. | Low: one run, confounded |
 | Several DeepSeek campaigns drifted toward a close, family-like bond, even with characters who entered on transactional terms. In the V4 Pro Elara run, a chieftain whose tribesman the player had harmed made him the tribe's shaman within a day. | Moderate as a tendency; not yet tested against an explicit counter-instruction. Hard failures without rescue also occur |
-| Wording test (separate short scene, Grok 4.5 Fast): with three different epithets for the game master, sensory-word density ranged from about 7 to 28 per 10,000 characters with one cast and from 9 to 12 with another. [VERIFY that only the epithet differed] | Low: single runs |
+| Wording test (separate short scene, Grok 4.5 Fast): with three different epithets for the game master, sensory-word density ranged from about 7 to 28 per 10,000 characters with one cast and from 9 to 12 with another. It is not yet verified that the epithet was the only difference. | Low: single runs |
 
 ## Observations from other campaigns
 
@@ -57,7 +57,7 @@ Lirael Multiplayer is a web app where humans and an AI game master act under one
 - [PROTOCOL.md](PROTOCOL.md): how a run is done
 - [RUNS.md](RUNS.md): run conditions and scores
 - [CORRECTIONS.md](CORRECTIONS.md): mistakes found and fixed
-- [scripts/count_metrics.py](scripts/count_metrics.py): word-list counts
+- [count_metrics.py](count_metrics.py): word-list counts
 
 ## Content note
 
